@@ -1,0 +1,26 @@
+[
+    {
+        "name": "山田太郎",
+        "role": "代表",
+        "description": "卓球歴10年。フォアハンドが得意です。",
+        "specialty": "フォアハンド"
+    },
+    {
+        "name": "佐藤花子",
+        "role": "副代表",
+        "description": "卓球歴8年。バックハンドが得意です。",
+        "specialty": "バックハンド"
+    },
+    {
+        "name": "鈴木一郎",
+        "role": "メンバー",
+        "description": "卓球歴5年。サーブが得意です。",
+        "specialty": "サーブ"
+    },
+    {
+        "name": "田中次郎",
+        "role": "メンバー",
+        "description": "卓球歴3年。初心者ですが、楽しくプレイしています。",
+        "specialty": null
+    }
+]
